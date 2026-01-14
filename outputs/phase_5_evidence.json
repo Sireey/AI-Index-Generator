@@ -6,7 +6,7 @@
       "outputs/phase_4_ontology.json"
     ],
     "config_hash": "f7a4b990",
-    "evidence_timestamp": "2026-01-14T17:32:24.171909",
+    "evidence_timestamp": "2026-01-14T21:07:27.000110",
     "retrieval": {
       "top_k": 5,
       "allowed_section_types": [

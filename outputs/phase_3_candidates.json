@@ -3,7 +3,7 @@
     "phase": 3,
     "source": "outputs/phase_2_enriched.json",
     "config_hash": "f7a4b990",
-    "extraction_timestamp": "2026-01-14T17:32:22.787751",
+    "extraction_timestamp": "2026-01-14T21:07:25.495455",
     "statistics": {
       "total_unique_candidates": 1184,
       "total_occurrences": 3801,

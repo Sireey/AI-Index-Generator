@@ -12,6 +12,7 @@ from candidate_extraction import run_phase_3  # noqa: E402
 from ontology import run_phase_4  # noqa: E402
 from evidence_mapping import HashEmbeddingFunction, run_phase_5  # noqa: E402
 from index_assembly import run_phase_6_index  # noqa: E402
+from teacher_access_expansion import run_phase_6b  # noqa: E402
 
 
 st.set_page_config(page_title="AI Index Generator", layout="wide")
@@ -81,14 +82,14 @@ def dummy_llm(concept: str, passage: str) -> str:
 
 
 def display_index(index_path: Path):
-    """Render the final index."""
+    """Render the final (expanded) index."""
     data = json.loads(index_path.read_text(encoding="utf-8"))
     index = data.get("index", [])
 
     st.subheader("Alphabetical Index")
 
     def format_locations(locations):
-        return "; ".join(f"{loc['unit']}/{loc['page']}" for loc in locations)
+        return "; ".join(locations)
 
     # Group entries by first letter for traditional layout
     grouped = {}
@@ -103,41 +104,30 @@ def display_index(index_path: Path):
             lines.append("")
         lines.append(f"{letter}")
         for entry in grouped[letter]:
-            line = entry["term"]
-            locations = entry.get("locations", [])
-            location_text = format_locations(locations)
-            if location_text:
-                line = f"{line}, {location_text}"
+            location_text = format_locations(entry.get("locations", []) or [])
+            if entry.get("type") == "alias":
+                line = f"{entry['term']}. See {entry['see']}."
+            elif location_text:
+                line = f"{entry['term']}, {location_text}"
+            elif entry.get("see"):
+                line = f"{entry['term']}. See {entry['see']}."
+            else:
+                line = entry["term"]
             lines.append(f"{line}")
-
-            see_ref = entry.get("see")
-            if see_ref:
-                lines.append(f"  See {see_ref}.")
-            see_also = entry.get("see_also")
-            if see_also:
-                lines.append(f"  See also {see_also}.")
-
-            for sub in entry.get("subentries", []):
-                sub_line = sub.get("term", "")
-                sub_locations = sub.get("locations", [])
-                sub_loc_text = format_locations(sub_locations)
-                if sub_loc_text:
-                    sub_line = f"{sub_line}, {sub_loc_text}"
-                lines.append(f"  {sub_line}")
 
     index_text = "\n".join(lines)
     st.markdown(f"<div class='page'><div class='index-container'>{index_text}</div></div>", unsafe_allow_html=True)
 
     st.download_button(
-        label="Download final_index.json",
+        label="Download final_index_expanded.json",
         data=index_path.read_bytes(),
-        file_name="final_index.json",
+        file_name="final_index_expanded.json",
         mime="application/json",
     )
 
 
 def run_pipeline(uploaded_pdf: Path):
-    """Run Phases 1-6 sequentially on the uploaded PDF."""
+    """Run Phases 1-6 + 6B sequentially on the uploaded PDF."""
     status = st.status("Running pipeline...", expanded=True)
     try:
         status.write("Phase 1: PDF extraction")
@@ -161,6 +151,9 @@ def run_pipeline(uploaded_pdf: Path):
         status.write("Phase 6: Index assembly")
         run_phase_6_index()
 
+        status.write("Phase 6B: Teacher-facing expansion")
+        run_phase_6b()
+
         status.update(label="Pipeline completed", state="complete", expanded=False)
         return True
     except Exception as e:
@@ -180,4 +173,7 @@ if generate:
         success = run_pipeline(pdf_path)
         if success:
             st.success("Index generated successfully.")
-            display_index(Path("outputs/final_index.json"))
+            expanded_path = Path("outputs/final_index_expanded.json")
+            base_path = Path("outputs/final_index.json")
+            path_to_use = expanded_path if expanded_path.exists() else base_path
+            display_index(path_to_use)

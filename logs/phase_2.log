@@ -1,127 +1,127 @@
-{"timestamp": "2026-01-14T17:32:21.557570", "phase": 2, "event": "phase_start", "config_hash": "f7a4b990"}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "input_loaded", "page_count": 110}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 1, "unit": null, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 2, "unit": null, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 3, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 4, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 5, "unit": null, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 6, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 7, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.559546", "phase": 2, "event": "page_enriched", "page": 8, "unit": null, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "page_enriched", "page": 9, "unit": 5, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "page_enriched", "page": 10, "unit": 15, "strand": "Word Work", "section_type": "assessment", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "page_enriched", "page": 11, "unit": 15, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 12, "prev_unit": 15, "detected_unit": 10, "section_type": "primary_instruction"}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "page_enriched", "page": 12, "unit": 10, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "unit_decrease_allowed", "page": 13, "prev_unit": 10, "detected_unit": 3, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.575262", "phase": 2, "event": "page_enriched", "page": 13, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.588455", "phase": 2, "event": "page_enriched", "page": 14, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 15, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 16, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 17, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 18, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 19, "unit": 17, "strand": null, "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 20, "unit": 17, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.590318", "phase": 2, "event": "page_enriched", "page": 21, "unit": 17, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.607352", "phase": 2, "event": "page_enriched", "page": 22, "unit": 17, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "page_enriched", "page": 23, "unit": 17, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "page_enriched", "page": 24, "unit": 17, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "unit_decrease_allowed", "page": 25, "prev_unit": 17, "detected_unit": 3, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "page_enriched", "page": 25, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "page_enriched", "page": 26, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.609592", "phase": 2, "event": "page_enriched", "page": 27, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.626172", "phase": 2, "event": "page_enriched", "page": 28, "unit": 3, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.632227", "phase": 2, "event": "page_enriched", "page": 29, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.636266", "phase": 2, "event": "page_enriched", "page": 30, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.639872", "phase": 2, "event": "page_enriched", "page": 31, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.641459", "phase": 2, "event": "page_enriched", "page": 32, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.641459", "phase": 2, "event": "page_enriched", "page": 33, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.641459", "phase": 2, "event": "page_enriched", "page": 34, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.641459", "phase": 2, "event": "page_enriched", "page": 35, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 36, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 37, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 38, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 39, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 40, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "unit_decrease_allowed", "page": 41, "prev_unit": 3, "detected_unit": 1, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 41, "unit": 1, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 42, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.657096", "phase": 2, "event": "page_enriched", "page": 43, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.673473", "phase": 2, "event": "page_enriched", "page": 44, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.673473", "phase": 2, "event": "page_enriched", "page": 45, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.673473", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 46, "prev_unit": 15, "detected_unit": 1, "section_type": "independent_practice"}
-{"timestamp": "2026-01-14T17:32:21.673473", "phase": 2, "event": "page_enriched", "page": 46, "unit": 1, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.673473", "phase": 2, "event": "page_enriched", "page": 47, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.689640", "phase": 2, "event": "page_enriched", "page": 48, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 49, "unit": 17, "strand": null, "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 50, "prev_unit": 17, "detected_unit": 8, "section_type": "primary_instruction"}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 50, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 51, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 52, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 53, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.690371", "phase": 2, "event": "page_enriched", "page": 54, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.706486", "phase": 2, "event": "page_enriched", "page": 55, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.707371", "phase": 2, "event": "page_enriched", "page": 56, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.707371", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 57, "prev_unit": 8, "detected_unit": 3, "section_type": "primary_instruction"}
-{"timestamp": "2026-01-14T17:32:21.707371", "phase": 2, "event": "page_enriched", "page": 57, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.707371", "phase": 2, "event": "page_enriched", "page": 58, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.723717", "phase": 2, "event": "page_enriched", "page": 59, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.723717", "phase": 2, "event": "page_enriched", "page": 60, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.723717", "phase": 2, "event": "page_enriched", "page": 61, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.731853", "phase": 2, "event": "page_enriched", "page": 62, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.740180", "phase": 2, "event": "page_enriched", "page": 63, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.745183", "phase": 2, "event": "page_enriched", "page": 64, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.748176", "phase": 2, "event": "page_enriched", "page": 65, "unit": 3, "strand": null, "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.757624", "phase": 2, "event": "page_enriched", "page": 66, "unit": 8, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.763671", "phase": 2, "event": "page_enriched", "page": 67, "unit": 8, "strand": null, "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.767581", "phase": 2, "event": "page_enriched", "page": 68, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.770582", "phase": 2, "event": "unit_decrease_allowed", "page": 69, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.771818", "phase": 2, "event": "page_enriched", "page": 69, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.774864", "phase": 2, "event": "page_enriched", "page": 70, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.780852", "phase": 2, "event": "page_enriched", "page": 71, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.783845", "phase": 2, "event": "page_enriched", "page": 72, "unit": 8, "strand": "Writing", "section_type": "guided_practice", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.785756", "phase": 2, "event": "unit_decrease_allowed", "page": 73, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.791501", "phase": 2, "event": "page_enriched", "page": 73, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.793556", "phase": 2, "event": "page_enriched", "page": 74, "unit": 3, "strand": "Word Work", "section_type": "objective", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.796523", "phase": 2, "event": "page_enriched", "page": 75, "unit": 3, "strand": "Writing", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.800544", "phase": 2, "event": "page_enriched", "page": 76, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.801527", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 77, "prev_unit": 8, "detected_unit": 3, "section_type": "assessment"}
-{"timestamp": "2026-01-14T17:32:21.802525", "phase": 2, "event": "page_enriched", "page": 77, "unit": 3, "strand": "Word Work", "section_type": "assessment", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.804783", "phase": 2, "event": "page_enriched", "page": 78, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.805782", "phase": 2, "event": "page_enriched", "page": 79, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.809906", "phase": 2, "event": "page_enriched", "page": 80, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.814906", "phase": 2, "event": "page_enriched", "page": 81, "unit": 8, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.815889", "phase": 2, "event": "page_enriched", "page": 82, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.818439", "phase": 2, "event": "unit_decrease_allowed", "page": 83, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
-{"timestamp": "2026-01-14T17:32:21.818439", "phase": 2, "event": "page_enriched", "page": 83, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.818439", "phase": 2, "event": "page_enriched", "page": 84, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.822911", "phase": 2, "event": "page_enriched", "page": 85, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.823272", "phase": 2, "event": "page_enriched", "page": 86, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.823272", "phase": 2, "event": "page_enriched", "page": 87, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.823272", "phase": 2, "event": "page_enriched", "page": 88, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.839713", "phase": 2, "event": "page_enriched", "page": 89, "unit": 5, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.841593", "phase": 2, "event": "page_enriched", "page": 90, "unit": 5, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.853999", "phase": 2, "event": "page_enriched", "page": 91, "unit": 5, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.856612", "phase": 2, "event": "page_enriched", "page": 92, "unit": 5, "strand": "Writing", "section_type": "primary_instruction", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.859170", "phase": 2, "event": "page_enriched", "page": 93, "unit": 5, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.859170", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 49, "prev_unit": 5, "detected_unit": 3, "section_type": "primary_instruction"}
-{"timestamp": "2026-01-14T17:32:21.859170", "phase": 2, "event": "page_enriched", "page": 49, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.873051", "phase": 2, "event": "page_enriched", "page": 50, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.880246", "phase": 2, "event": "page_enriched", "page": 51, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.880246", "phase": 2, "event": "page_enriched", "page": 52, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.880246", "phase": 2, "event": "page_enriched", "page": 53, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 54, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 55, "unit": 3, "strand": "Word Work", "section_type": "assessment", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 56, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 57, "unit": 8, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 58, "unit": 8, "strand": null, "section_type": "assessment", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.889923", "phase": 2, "event": "page_enriched", "page": 59, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.906813", "phase": 2, "event": "page_enriched", "page": 60, "unit": 8, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.911483", "phase": 2, "event": "page_enriched", "page": 61, "unit": 8, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.916071", "phase": 2, "event": "page_enriched", "page": 107, "unit": 8, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.916071", "phase": 2, "event": "page_enriched", "page": 108, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.923411", "phase": 2, "event": "page_enriched", "page": 109, "unit": 8, "strand": "Writing", "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.923411", "phase": 2, "event": "page_enriched", "page": 110, "unit": 8, "strand": null, "section_type": "unknown", "unit_detected": false}
-{"timestamp": "2026-01-14T17:32:21.923411", "phase": 2, "event": "enrichment_complete", "total_pages": 110, "pages_with_unit": 102, "pages_with_lesson": 0, "lesson_status": "not_inferred_phase_2", "pages_with_strand": 92, "units_found": [1, 3, 5, 8, 10, 15, 17], "strands_found": ["Reading", "Word Work", "Writing"], "section_types": {"unknown": 23, "reference": 47, "primary_instruction": 20, "assessment": 4, "independent_practice": 6, "guided_practice": 9, "objective": 1}}
-{"timestamp": "2026-01-14T17:32:21.940548", "phase": 2, "event": "output_written", "path": "outputs/phase_2_enriched.json"}
-{"timestamp": "2026-01-14T17:32:21.940548", "phase": 2, "event": "phase_complete"}
+{"timestamp": "2026-01-14T21:07:24.416198", "phase": 2, "event": "phase_start", "config_hash": "f7a4b990"}
+{"timestamp": "2026-01-14T21:07:24.420054", "phase": 2, "event": "input_loaded", "page_count": 110}
+{"timestamp": "2026-01-14T21:07:24.420054", "phase": 2, "event": "page_enriched", "page": 1, "unit": null, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.422485", "phase": 2, "event": "page_enriched", "page": 2, "unit": null, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.422485", "phase": 2, "event": "page_enriched", "page": 3, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.425928", "phase": 2, "event": "page_enriched", "page": 4, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.427370", "phase": 2, "event": "page_enriched", "page": 5, "unit": null, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.427370", "phase": 2, "event": "page_enriched", "page": 6, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.429802", "phase": 2, "event": "page_enriched", "page": 7, "unit": null, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.430305", "phase": 2, "event": "page_enriched", "page": 8, "unit": null, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.430305", "phase": 2, "event": "page_enriched", "page": 9, "unit": 5, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.434309", "phase": 2, "event": "page_enriched", "page": 10, "unit": 15, "strand": "Word Work", "section_type": "assessment", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.435982", "phase": 2, "event": "page_enriched", "page": 11, "unit": 15, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.435982", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 12, "prev_unit": 15, "detected_unit": 10, "section_type": "primary_instruction"}
+{"timestamp": "2026-01-14T21:07:24.435982", "phase": 2, "event": "page_enriched", "page": 12, "unit": 10, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.439585", "phase": 2, "event": "unit_decrease_allowed", "page": 13, "prev_unit": 10, "detected_unit": 3, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.439585", "phase": 2, "event": "page_enriched", "page": 13, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.441352", "phase": 2, "event": "page_enriched", "page": 14, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.444246", "phase": 2, "event": "page_enriched", "page": 15, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.445184", "phase": 2, "event": "page_enriched", "page": 16, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.492417", "phase": 2, "event": "page_enriched", "page": 17, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.494438", "phase": 2, "event": "page_enriched", "page": 18, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.498930", "phase": 2, "event": "page_enriched", "page": 19, "unit": 17, "strand": null, "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.501504", "phase": 2, "event": "page_enriched", "page": 20, "unit": 17, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.510954", "phase": 2, "event": "page_enriched", "page": 21, "unit": 17, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.520138", "phase": 2, "event": "page_enriched", "page": 22, "unit": 17, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.527247", "phase": 2, "event": "page_enriched", "page": 23, "unit": 17, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.527247", "phase": 2, "event": "page_enriched", "page": 24, "unit": 17, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.527247", "phase": 2, "event": "unit_decrease_allowed", "page": 25, "prev_unit": 17, "detected_unit": 3, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.532839", "phase": 2, "event": "page_enriched", "page": 25, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.534230", "phase": 2, "event": "page_enriched", "page": 26, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.534230", "phase": 2, "event": "page_enriched", "page": 27, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.539719", "phase": 2, "event": "page_enriched", "page": 28, "unit": 3, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.541725", "phase": 2, "event": "page_enriched", "page": 29, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.548540", "phase": 2, "event": "page_enriched", "page": 30, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.548540", "phase": 2, "event": "page_enriched", "page": 31, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.557421", "phase": 2, "event": "page_enriched", "page": 32, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.557421", "phase": 2, "event": "page_enriched", "page": 33, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 34, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 35, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 36, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 37, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 38, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 39, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.564171", "phase": 2, "event": "page_enriched", "page": 40, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.575713", "phase": 2, "event": "unit_decrease_allowed", "page": 41, "prev_unit": 3, "detected_unit": 1, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.575713", "phase": 2, "event": "page_enriched", "page": 41, "unit": 1, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.575713", "phase": 2, "event": "page_enriched", "page": 42, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.580022", "phase": 2, "event": "page_enriched", "page": 43, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.580022", "phase": 2, "event": "page_enriched", "page": 44, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.580022", "phase": 2, "event": "page_enriched", "page": 45, "unit": 15, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.587774", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 46, "prev_unit": 15, "detected_unit": 1, "section_type": "independent_practice"}
+{"timestamp": "2026-01-14T21:07:24.587774", "phase": 2, "event": "page_enriched", "page": 46, "unit": 1, "strand": "Word Work", "section_type": "independent_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.587774", "phase": 2, "event": "page_enriched", "page": 47, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.587774", "phase": 2, "event": "page_enriched", "page": 48, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 49, "unit": 17, "strand": null, "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 50, "prev_unit": 17, "detected_unit": 8, "section_type": "primary_instruction"}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 50, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 51, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 52, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 53, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 54, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 55, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.595812", "phase": 2, "event": "page_enriched", "page": 56, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.609906", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 57, "prev_unit": 8, "detected_unit": 3, "section_type": "primary_instruction"}
+{"timestamp": "2026-01-14T21:07:24.609906", "phase": 2, "event": "page_enriched", "page": 57, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.611646", "phase": 2, "event": "page_enriched", "page": 58, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.619132", "phase": 2, "event": "page_enriched", "page": 59, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.619132", "phase": 2, "event": "page_enriched", "page": 60, "unit": 3, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.619132", "phase": 2, "event": "page_enriched", "page": 61, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.619132", "phase": 2, "event": "page_enriched", "page": 62, "unit": 3, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.630163", "phase": 2, "event": "page_enriched", "page": 63, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.631292", "phase": 2, "event": "page_enriched", "page": 64, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.631292", "phase": 2, "event": "page_enriched", "page": 65, "unit": 3, "strand": null, "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.631292", "phase": 2, "event": "page_enriched", "page": 66, "unit": 8, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.643266", "phase": 2, "event": "page_enriched", "page": 67, "unit": 8, "strand": null, "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.649073", "phase": 2, "event": "page_enriched", "page": 68, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.649073", "phase": 2, "event": "unit_decrease_allowed", "page": 69, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.649073", "phase": 2, "event": "page_enriched", "page": 69, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.649073", "phase": 2, "event": "page_enriched", "page": 70, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.649073", "phase": 2, "event": "page_enriched", "page": 71, "unit": 8, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659259", "phase": 2, "event": "page_enriched", "page": 72, "unit": 8, "strand": "Writing", "section_type": "guided_practice", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "unit_decrease_allowed", "page": 73, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 73, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 74, "unit": 3, "strand": "Word Work", "section_type": "objective", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 75, "unit": 3, "strand": "Writing", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 76, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 77, "prev_unit": 8, "detected_unit": 3, "section_type": "assessment"}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 77, "unit": 3, "strand": "Word Work", "section_type": "assessment", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 78, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.659911", "phase": 2, "event": "page_enriched", "page": 79, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "page_enriched", "page": 80, "unit": 8, "strand": "Reading", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "page_enriched", "page": 81, "unit": 8, "strand": "Word Work", "section_type": "guided_practice", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "page_enriched", "page": 82, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "unit_decrease_allowed", "page": 83, "prev_unit": 8, "detected_unit": 3, "section_type": "reference"}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "page_enriched", "page": 83, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.675739", "phase": 2, "event": "page_enriched", "page": 84, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.684756", "phase": 2, "event": "page_enriched", "page": 85, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.684756", "phase": 2, "event": "page_enriched", "page": 86, "unit": 3, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.684756", "phase": 2, "event": "page_enriched", "page": 87, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.690751", "phase": 2, "event": "page_enriched", "page": 88, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.690751", "phase": 2, "event": "page_enriched", "page": 89, "unit": 5, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.690751", "phase": 2, "event": "page_enriched", "page": 90, "unit": 5, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.706417", "phase": 2, "event": "page_enriched", "page": 91, "unit": 5, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.706417", "phase": 2, "event": "page_enriched", "page": 92, "unit": 5, "strand": "Writing", "section_type": "primary_instruction", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.706417", "phase": 2, "event": "page_enriched", "page": 93, "unit": 5, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.706417", "phase": 2, "event": "warning_unit_decrease_instructional", "page": 49, "prev_unit": 5, "detected_unit": 3, "section_type": "primary_instruction"}
+{"timestamp": "2026-01-14T21:07:24.706417", "phase": 2, "event": "page_enriched", "page": 49, "unit": 3, "strand": "Reading", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.718156", "phase": 2, "event": "page_enriched", "page": 50, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.722133", "phase": 2, "event": "page_enriched", "page": 51, "unit": 3, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.724140", "phase": 2, "event": "page_enriched", "page": 52, "unit": 3, "strand": "Word Work", "section_type": "primary_instruction", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.731401", "phase": 2, "event": "page_enriched", "page": 53, "unit": 3, "strand": "Reading", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.734998", "phase": 2, "event": "page_enriched", "page": 54, "unit": 3, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.738203", "phase": 2, "event": "page_enriched", "page": 55, "unit": 3, "strand": "Word Work", "section_type": "assessment", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 56, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": true}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 57, "unit": 8, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 58, "unit": 8, "strand": null, "section_type": "assessment", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 59, "unit": 8, "strand": "Word Work", "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 60, "unit": 8, "strand": "Word Work", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.740209", "phase": 2, "event": "page_enriched", "page": 61, "unit": 8, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.753925", "phase": 2, "event": "page_enriched", "page": 107, "unit": 8, "strand": "Reading", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.753925", "phase": 2, "event": "page_enriched", "page": 108, "unit": 8, "strand": null, "section_type": "reference", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.753925", "phase": 2, "event": "page_enriched", "page": 109, "unit": 8, "strand": "Writing", "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.753925", "phase": 2, "event": "page_enriched", "page": 110, "unit": 8, "strand": null, "section_type": "unknown", "unit_detected": false}
+{"timestamp": "2026-01-14T21:07:24.753925", "phase": 2, "event": "enrichment_complete", "total_pages": 110, "pages_with_unit": 102, "pages_with_lesson": 0, "lesson_status": "not_inferred_phase_2", "pages_with_strand": 92, "units_found": [1, 3, 5, 8, 10, 15, 17], "strands_found": ["Reading", "Word Work", "Writing"], "section_types": {"unknown": 23, "reference": 47, "primary_instruction": 20, "assessment": 4, "independent_practice": 6, "guided_practice": 9, "objective": 1}}
+{"timestamp": "2026-01-14T21:07:24.771557", "phase": 2, "event": "output_written", "path": "outputs/phase_2_enriched.json"}
+{"timestamp": "2026-01-14T21:07:24.771557", "phase": 2, "event": "phase_complete"}

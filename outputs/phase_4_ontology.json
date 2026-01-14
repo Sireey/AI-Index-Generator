@@ -3,7 +3,7 @@
     "phase": 4,
     "source": "outputs/phase_3_candidates.json",
     "config_hash": "f7a4b990",
-    "freeze_timestamp": "2026-01-14T17:32:23.651520",
+    "freeze_timestamp": "2026-01-14T21:07:26.351829",
     "statistics": {
       "total_candidates": 1184,
       "promoted_terms": 125,

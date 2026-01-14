@@ -1,0 +1,1721 @@
+{
+  "metadata": {
+    "phase": "6B",
+    "sources": [
+      "outputs/final_index.json",
+      "outputs/phase_3_candidates.json",
+      "outputs/phase_4_ontology.json",
+      "outputs/phase_2_enriched.json"
+    ],
+    "config_hash": "f7a4b990",
+    "generated_timestamp": "2026-01-14T21:07:27.035512",
+    "statistics": {
+      "canonical_entries": 38,
+      "alias_entries": 55,
+      "compound_entries": 148,
+      "total_entries": 241
+    }
+  },
+  "index": [
+    {
+      "term": "Assessment\u2014Close Reading",
+      "type": "compound",
+      "see": "Close Reading",
+      "concept": "Close Reading",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Comprehension",
+      "type": "compound",
+      "see": "Comprehension",
+      "concept": "Comprehension",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014decoding",
+      "type": "compound",
+      "see": "decoding",
+      "concept": "decoding",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Decoding and Encoding",
+      "type": "compound",
+      "see": "Decoding and Encoding",
+      "concept": "Decoding and Encoding",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014decoding and fluency",
+      "type": "alias",
+      "see": "Decoding and Fluency"
+    },
+    {
+      "term": "Assessment\u2014Decoding and Fluency",
+      "type": "compound",
+      "see": "Decoding and Fluency",
+      "concept": "Decoding and Fluency",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014decoding support",
+      "type": "alias",
+      "see": "Decoding Support"
+    },
+    {
+      "term": "Assessment\u2014Decoding Support",
+      "type": "compound",
+      "see": "Decoding Support",
+      "concept": "Decoding Support",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014encoding",
+      "type": "compound",
+      "see": "encoding",
+      "concept": "encoding",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Fluency",
+      "type": "compound",
+      "see": "Fluency",
+      "concept": "Fluency",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014independent reading",
+      "type": "compound",
+      "see": "independent reading",
+      "concept": "independent reading",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014letter formation",
+      "type": "compound",
+      "see": "letter formation",
+      "concept": "letter formation",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Letter Formation Materials",
+      "type": "compound",
+      "see": "Letter Formation Materials",
+      "concept": "Letter Formation Materials",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014letter-sound",
+      "type": "compound",
+      "see": "letter-sound",
+      "concept": "letter-sound",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014letter-sound mapping",
+      "type": "compound",
+      "see": "letter-sound mapping",
+      "concept": "letter-sound mapping",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014letter-sound patterns",
+      "type": "compound",
+      "see": "letter-sound patterns",
+      "concept": "letter-sound patterns",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Long-Vowel",
+      "type": "compound",
+      "see": "Long-Vowel",
+      "concept": "Long-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Main Reader",
+      "type": "compound",
+      "see": "Main Reader",
+      "concept": "Main Reader",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Main Reader Story Materials",
+      "type": "compound",
+      "see": "Main Reader Story Materials",
+      "concept": "Main Reader Story Materials",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014memory word",
+      "type": "compound",
+      "see": "memory word",
+      "concept": "memory word",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014new memory words",
+      "type": "alias",
+      "see": "New Memory Words"
+    },
+    {
+      "term": "Assessment\u2014New Memory Words",
+      "type": "compound",
+      "see": "New Memory Words",
+      "concept": "New Memory Words",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Oral Language",
+      "type": "compound",
+      "see": "Oral Language",
+      "concept": "Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Oral Language Oral Language",
+      "type": "compound",
+      "see": "Oral Language Oral Language",
+      "concept": "Oral Language Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014phoneme articulation",
+      "type": "compound",
+      "see": "phoneme articulation",
+      "concept": "phoneme articulation",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Phonemic Awareness",
+      "type": "compound",
+      "see": "Phonemic Awareness",
+      "concept": "Phonemic Awareness",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Phonemic Awareness Identifying",
+      "type": "compound",
+      "see": "Phonemic Awareness Identifying",
+      "concept": "Phonemic Awareness Identifying",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014phonics",
+      "type": "compound",
+      "see": "phonics",
+      "concept": "phonics",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Phonics Family",
+      "type": "compound",
+      "see": "Phonics Family",
+      "concept": "Phonics Family",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Picture-Text",
+      "type": "compound",
+      "see": "Picture-Text",
+      "concept": "Picture-Text",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014reading comprehension",
+      "type": "compound",
+      "see": "reading comprehension",
+      "concept": "reading comprehension",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Reading Skills Book",
+      "type": "compound",
+      "see": "Reading Skills Book",
+      "concept": "Reading Skills Book",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Short-Vowel",
+      "type": "compound",
+      "see": "Short-Vowel",
+      "concept": "Short-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Sound-Out",
+      "type": "compound",
+      "see": "Sound-Out",
+      "concept": "Sound-Out",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014sound-spelling",
+      "type": "compound",
+      "see": "sound-spelling",
+      "concept": "sound-spelling",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014spelling",
+      "type": "compound",
+      "see": "spelling",
+      "concept": "spelling",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Spelling Card",
+      "type": "compound",
+      "see": "Spelling Card",
+      "concept": "Spelling Card",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Teaching Writing",
+      "type": "compound",
+      "see": "Teaching Writing",
+      "concept": "Teaching Writing",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Vocabulary",
+      "type": "compound",
+      "see": "Vocabulary",
+      "concept": "Vocabulary",
+      "locations": []
+    },
+    {
+      "term": "Assessment\u2014Word Work Phonemic Awareness",
+      "type": "compound",
+      "see": "Word Work Phonemic Awareness",
+      "concept": "Word Work Phonemic Awareness",
+      "locations": []
+    },
+    {
+      "term": "Close Reading",
+      "term_id": "close_reading",
+      "type": "canonical",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Comprehension",
+      "term_id": "comprehension",
+      "type": "canonical",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "decoding",
+      "term_id": "decoding",
+      "type": "canonical",
+      "locations": [
+        "3/50",
+        "3/62",
+        "5/9",
+        "10/12"
+      ]
+    },
+    {
+      "term": "Decoding and Encoding",
+      "term_id": "decoding_and_encoding",
+      "type": "canonical",
+      "locations": [
+        "3/50"
+      ]
+    },
+    {
+      "term": "Decoding and Fluency",
+      "term_id": "decoding_and_fluency",
+      "type": "canonical",
+      "locations": [
+        "3/58"
+      ]
+    },
+    {
+      "term": "Decoding Support",
+      "term_id": "decoding_support",
+      "type": "canonical",
+      "locations": [
+        "3/58",
+        "8/81"
+      ]
+    },
+    {
+      "term": "encoding",
+      "term_id": "encoding",
+      "type": "canonical",
+      "locations": [
+        "3/34",
+        "3/40",
+        "15/42"
+      ]
+    },
+    {
+      "term": "Fluency",
+      "term_id": "fluency",
+      "type": "canonical",
+      "locations": [
+        "3/57",
+        "5/91"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Close Reading",
+      "type": "compound",
+      "see": "Close Reading",
+      "concept": "Close Reading",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Comprehension",
+      "type": "compound",
+      "see": "Comprehension",
+      "concept": "Comprehension",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014decoding",
+      "type": "alias",
+      "see": "decoding"
+    },
+    {
+      "term": "Guided practice\u2014decoding",
+      "type": "compound",
+      "concept": "decoding",
+      "locations": [
+        "3/62"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Decoding and Encoding",
+      "type": "compound",
+      "see": "Decoding and Encoding",
+      "concept": "Decoding and Encoding",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014decoding and fluency",
+      "type": "alias",
+      "see": "Decoding and Fluency"
+    },
+    {
+      "term": "Guided practice\u2014Decoding and Fluency",
+      "type": "compound",
+      "concept": "Decoding and Fluency",
+      "locations": [
+        "3/58"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014decoding support",
+      "type": "alias",
+      "see": "Decoding Support"
+    },
+    {
+      "term": "Guided practice\u2014Decoding Support",
+      "type": "compound",
+      "concept": "Decoding Support",
+      "locations": [
+        "3/58",
+        "8/81"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014encoding",
+      "type": "alias",
+      "see": "encoding"
+    },
+    {
+      "term": "Guided practice\u2014encoding",
+      "type": "compound",
+      "concept": "encoding",
+      "locations": [
+        "3/40"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Fluency",
+      "type": "compound",
+      "see": "Fluency",
+      "concept": "Fluency",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014independent reading",
+      "type": "compound",
+      "see": "independent reading",
+      "concept": "independent reading",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014letter formation",
+      "type": "alias",
+      "see": "letter formation"
+    },
+    {
+      "term": "Guided practice\u2014letter formation",
+      "type": "compound",
+      "concept": "letter formation",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014letter formation materials",
+      "type": "alias",
+      "see": "Letter Formation Materials"
+    },
+    {
+      "term": "Guided practice\u2014Letter Formation Materials",
+      "type": "compound",
+      "concept": "Letter Formation Materials",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014letter-sound",
+      "type": "compound",
+      "see": "letter-sound",
+      "concept": "letter-sound",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014letter-sound mapping",
+      "type": "compound",
+      "see": "letter-sound mapping",
+      "concept": "letter-sound mapping",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014letter-sound patterns",
+      "type": "compound",
+      "see": "letter-sound patterns",
+      "concept": "letter-sound patterns",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Long-Vowel",
+      "type": "compound",
+      "see": "Long-Vowel",
+      "concept": "Long-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Main Reader",
+      "type": "compound",
+      "see": "Main Reader",
+      "concept": "Main Reader",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Main Reader Story Materials",
+      "type": "compound",
+      "see": "Main Reader Story Materials",
+      "concept": "Main Reader Story Materials",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014memory word",
+      "type": "alias",
+      "see": "memory word"
+    },
+    {
+      "term": "Guided practice\u2014memory word",
+      "type": "compound",
+      "concept": "memory word",
+      "locations": [
+        "3/40",
+        "3/47"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014new memory words",
+      "type": "alias",
+      "see": "New Memory Words"
+    },
+    {
+      "term": "Guided practice\u2014New Memory Words",
+      "type": "compound",
+      "concept": "New Memory Words",
+      "locations": [
+        "3/58"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Oral Language",
+      "type": "compound",
+      "see": "Oral Language",
+      "concept": "Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Oral Language Oral Language",
+      "type": "compound",
+      "see": "Oral Language Oral Language",
+      "concept": "Oral Language Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014phoneme articulation",
+      "type": "alias",
+      "see": "phoneme articulation"
+    },
+    {
+      "term": "Guided practice\u2014phoneme articulation",
+      "type": "compound",
+      "concept": "phoneme articulation",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014phonemic awareness",
+      "type": "alias",
+      "see": "Phonemic Awareness"
+    },
+    {
+      "term": "Guided practice\u2014Phonemic Awareness",
+      "type": "compound",
+      "concept": "Phonemic Awareness",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014phonemic awareness identifying",
+      "type": "alias",
+      "see": "Phonemic Awareness Identifying"
+    },
+    {
+      "term": "Guided practice\u2014Phonemic Awareness Identifying",
+      "type": "compound",
+      "concept": "Phonemic Awareness Identifying",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014phonics",
+      "type": "alias",
+      "see": "phonics"
+    },
+    {
+      "term": "Guided practice\u2014phonics",
+      "type": "compound",
+      "concept": "phonics",
+      "locations": [
+        "3/32"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Phonics Family",
+      "type": "compound",
+      "see": "Phonics Family",
+      "concept": "Phonics Family",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Picture-Text",
+      "type": "compound",
+      "see": "Picture-Text",
+      "concept": "Picture-Text",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014reading comprehension",
+      "type": "compound",
+      "see": "reading comprehension",
+      "concept": "reading comprehension",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Reading Skills Book",
+      "type": "compound",
+      "see": "Reading Skills Book",
+      "concept": "Reading Skills Book",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Short-Vowel",
+      "type": "compound",
+      "see": "Short-Vowel",
+      "concept": "Short-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Sound-Out",
+      "type": "compound",
+      "see": "Sound-Out",
+      "concept": "Sound-Out",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014sound-spelling",
+      "type": "compound",
+      "see": "sound-spelling",
+      "concept": "sound-spelling",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014spelling",
+      "type": "compound",
+      "see": "spelling",
+      "concept": "spelling",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014Spelling Card",
+      "type": "compound",
+      "see": "Spelling Card",
+      "concept": "Spelling Card",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014teaching writing",
+      "type": "alias",
+      "see": "Teaching Writing"
+    },
+    {
+      "term": "Guided practice\u2014Teaching Writing",
+      "type": "compound",
+      "concept": "Teaching Writing",
+      "locations": [
+        "8/72"
+      ]
+    },
+    {
+      "term": "Guided practice\u2014Vocabulary",
+      "type": "compound",
+      "see": "Vocabulary",
+      "concept": "Vocabulary",
+      "locations": []
+    },
+    {
+      "term": "Guided practice\u2014word work phonemic awareness",
+      "type": "alias",
+      "see": "Word Work Phonemic Awareness"
+    },
+    {
+      "term": "Guided practice\u2014Word Work Phonemic Awareness",
+      "type": "compound",
+      "concept": "Word Work Phonemic Awareness",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014Close Reading",
+      "type": "compound",
+      "see": "Close Reading",
+      "concept": "Close Reading",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Comprehension",
+      "type": "compound",
+      "see": "Comprehension",
+      "concept": "Comprehension",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014decoding",
+      "type": "compound",
+      "see": "decoding",
+      "concept": "decoding",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Decoding and Encoding",
+      "type": "compound",
+      "see": "Decoding and Encoding",
+      "concept": "Decoding and Encoding",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Decoding and Fluency",
+      "type": "compound",
+      "see": "Decoding and Fluency",
+      "concept": "Decoding and Fluency",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Decoding Support",
+      "type": "compound",
+      "see": "Decoding Support",
+      "concept": "Decoding Support",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014encoding",
+      "type": "alias",
+      "see": "encoding"
+    },
+    {
+      "term": "Independent practice\u2014encoding",
+      "type": "compound",
+      "concept": "encoding",
+      "locations": [
+        "15/42"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014Fluency",
+      "type": "compound",
+      "see": "Fluency",
+      "concept": "Fluency",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014independent reading",
+      "type": "compound",
+      "see": "independent reading",
+      "concept": "independent reading",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014letter formation",
+      "type": "compound",
+      "see": "letter formation",
+      "concept": "letter formation",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Letter Formation Materials",
+      "type": "compound",
+      "see": "Letter Formation Materials",
+      "concept": "Letter Formation Materials",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014letter-sound",
+      "type": "compound",
+      "see": "letter-sound",
+      "concept": "letter-sound",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014letter-sound mapping",
+      "type": "alias",
+      "see": "letter-sound mapping"
+    },
+    {
+      "term": "Independent practice\u2014letter-sound mapping",
+      "type": "compound",
+      "concept": "letter-sound mapping",
+      "locations": [
+        "15/45"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014letter-sound patterns",
+      "type": "compound",
+      "see": "letter-sound patterns",
+      "concept": "letter-sound patterns",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Long-Vowel",
+      "type": "compound",
+      "see": "Long-Vowel",
+      "concept": "Long-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Main Reader",
+      "type": "compound",
+      "see": "Main Reader",
+      "concept": "Main Reader",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Main Reader Story Materials",
+      "type": "compound",
+      "see": "Main Reader Story Materials",
+      "concept": "Main Reader Story Materials",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014memory word",
+      "type": "alias",
+      "see": "memory word"
+    },
+    {
+      "term": "Independent practice\u2014memory word",
+      "type": "compound",
+      "concept": "memory word",
+      "locations": [
+        "15/45"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014New Memory Words",
+      "type": "compound",
+      "see": "New Memory Words",
+      "concept": "New Memory Words",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Oral Language",
+      "type": "compound",
+      "see": "Oral Language",
+      "concept": "Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Oral Language Oral Language",
+      "type": "compound",
+      "see": "Oral Language Oral Language",
+      "concept": "Oral Language Oral Language",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014phoneme articulation",
+      "type": "compound",
+      "see": "phoneme articulation",
+      "concept": "phoneme articulation",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014phonemic awareness",
+      "type": "alias",
+      "see": "Phonemic Awareness"
+    },
+    {
+      "term": "Independent practice\u2014Phonemic Awareness",
+      "type": "compound",
+      "concept": "Phonemic Awareness",
+      "locations": [
+        "15/42"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014Phonemic Awareness Identifying",
+      "type": "compound",
+      "see": "Phonemic Awareness Identifying",
+      "concept": "Phonemic Awareness Identifying",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014phonics",
+      "type": "alias",
+      "see": "phonics"
+    },
+    {
+      "term": "Independent practice\u2014phonics",
+      "type": "compound",
+      "concept": "phonics",
+      "locations": [
+        "15/42"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014phonics family",
+      "type": "alias",
+      "see": "Phonics Family"
+    },
+    {
+      "term": "Independent practice\u2014Phonics Family",
+      "type": "compound",
+      "concept": "Phonics Family",
+      "locations": [
+        "15/42"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014Picture-Text",
+      "type": "compound",
+      "see": "Picture-Text",
+      "concept": "Picture-Text",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014reading comprehension",
+      "type": "compound",
+      "see": "reading comprehension",
+      "concept": "reading comprehension",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Reading Skills Book",
+      "type": "compound",
+      "see": "Reading Skills Book",
+      "concept": "Reading Skills Book",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Short-Vowel",
+      "type": "compound",
+      "see": "Short-Vowel",
+      "concept": "Short-Vowel",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Sound-Out",
+      "type": "compound",
+      "see": "Sound-Out",
+      "concept": "Sound-Out",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014sound-spelling",
+      "type": "alias",
+      "see": "sound-spelling"
+    },
+    {
+      "term": "Independent practice\u2014sound-spelling",
+      "type": "compound",
+      "concept": "sound-spelling",
+      "locations": [
+        "3/28",
+        "15/45"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014spelling",
+      "type": "alias",
+      "see": "spelling"
+    },
+    {
+      "term": "Independent practice\u2014spelling",
+      "type": "compound",
+      "concept": "spelling",
+      "locations": [
+        "3/28",
+        "15/44",
+        "15/45"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014spelling card",
+      "type": "alias",
+      "see": "Spelling Card"
+    },
+    {
+      "term": "Independent practice\u2014Spelling Card",
+      "type": "compound",
+      "concept": "Spelling Card",
+      "locations": [
+        "3/28"
+      ]
+    },
+    {
+      "term": "Independent practice\u2014Teaching Writing",
+      "type": "compound",
+      "see": "Teaching Writing",
+      "concept": "Teaching Writing",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Vocabulary",
+      "type": "compound",
+      "see": "Vocabulary",
+      "concept": "Vocabulary",
+      "locations": []
+    },
+    {
+      "term": "Independent practice\u2014Word Work Phonemic Awareness",
+      "type": "compound",
+      "see": "Word Work Phonemic Awareness",
+      "concept": "Word Work Phonemic Awareness",
+      "locations": []
+    },
+    {
+      "term": "independent reading",
+      "term_id": "independent_reading",
+      "type": "canonical",
+      "locations": [
+        "3/49",
+        "3/63"
+      ]
+    },
+    {
+      "term": "Instruction\u2014close reading",
+      "type": "alias",
+      "see": "Close Reading"
+    },
+    {
+      "term": "Instruction\u2014Close Reading",
+      "type": "compound",
+      "concept": "Close Reading",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Instruction\u2014comprehension",
+      "type": "alias",
+      "see": "Comprehension"
+    },
+    {
+      "term": "Instruction\u2014Comprehension",
+      "type": "compound",
+      "concept": "Comprehension",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Instruction\u2014decoding",
+      "type": "alias",
+      "see": "decoding"
+    },
+    {
+      "term": "Instruction\u2014decoding",
+      "type": "compound",
+      "concept": "decoding",
+      "locations": [
+        "3/50",
+        "5/9",
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014decoding and encoding",
+      "type": "alias",
+      "see": "Decoding and Encoding"
+    },
+    {
+      "term": "Instruction\u2014Decoding and Encoding",
+      "type": "compound",
+      "concept": "Decoding and Encoding",
+      "locations": [
+        "3/50"
+      ]
+    },
+    {
+      "term": "Instruction\u2014Decoding and Fluency",
+      "type": "compound",
+      "see": "Decoding and Fluency",
+      "concept": "Decoding and Fluency",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014Decoding Support",
+      "type": "compound",
+      "see": "Decoding Support",
+      "concept": "Decoding Support",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014encoding",
+      "type": "alias",
+      "see": "encoding"
+    },
+    {
+      "term": "Instruction\u2014encoding",
+      "type": "compound",
+      "concept": "encoding",
+      "locations": [
+        "3/34"
+      ]
+    },
+    {
+      "term": "Instruction\u2014fluency",
+      "type": "alias",
+      "see": "Fluency"
+    },
+    {
+      "term": "Instruction\u2014Fluency",
+      "type": "compound",
+      "concept": "Fluency",
+      "locations": [
+        "3/57",
+        "5/91"
+      ]
+    },
+    {
+      "term": "Instruction\u2014independent reading",
+      "type": "alias",
+      "see": "independent reading"
+    },
+    {
+      "term": "Instruction\u2014independent reading",
+      "type": "compound",
+      "concept": "independent reading",
+      "locations": [
+        "3/49",
+        "3/63"
+      ]
+    },
+    {
+      "term": "Instruction\u2014letter formation",
+      "type": "compound",
+      "see": "letter formation",
+      "concept": "letter formation",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014Letter Formation Materials",
+      "type": "compound",
+      "see": "Letter Formation Materials",
+      "concept": "Letter Formation Materials",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014letter-sound",
+      "type": "alias",
+      "see": "letter-sound"
+    },
+    {
+      "term": "Instruction\u2014letter-sound",
+      "type": "compound",
+      "concept": "letter-sound",
+      "locations": [
+        "3/50",
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014letter-sound mapping",
+      "type": "alias",
+      "see": "letter-sound mapping"
+    },
+    {
+      "term": "Instruction\u2014letter-sound mapping",
+      "type": "compound",
+      "concept": "letter-sound mapping",
+      "locations": [
+        "3/50"
+      ]
+    },
+    {
+      "term": "Instruction\u2014letter-sound patterns",
+      "type": "alias",
+      "see": "letter-sound patterns"
+    },
+    {
+      "term": "Instruction\u2014letter-sound patterns",
+      "type": "compound",
+      "concept": "letter-sound patterns",
+      "locations": [
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014long-vowel",
+      "type": "alias",
+      "see": "Long-Vowel"
+    },
+    {
+      "term": "Instruction\u2014Long-Vowel",
+      "type": "compound",
+      "concept": "Long-Vowel",
+      "locations": [
+        "5/89"
+      ]
+    },
+    {
+      "term": "Instruction\u2014main reader",
+      "type": "alias",
+      "see": "Main Reader"
+    },
+    {
+      "term": "Instruction\u2014Main Reader",
+      "type": "compound",
+      "concept": "Main Reader",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Instruction\u2014main reader story materials",
+      "type": "alias",
+      "see": "Main Reader Story Materials"
+    },
+    {
+      "term": "Instruction\u2014Main Reader Story Materials",
+      "type": "compound",
+      "concept": "Main Reader Story Materials",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Instruction\u2014memory word",
+      "type": "compound",
+      "see": "memory word",
+      "concept": "memory word",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014New Memory Words",
+      "type": "compound",
+      "see": "New Memory Words",
+      "concept": "New Memory Words",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014oral language",
+      "type": "alias",
+      "see": "Oral Language"
+    },
+    {
+      "term": "Instruction\u2014Oral Language",
+      "type": "compound",
+      "concept": "Oral Language",
+      "locations": [
+        "5/91"
+      ]
+    },
+    {
+      "term": "Instruction\u2014oral language oral language",
+      "type": "alias",
+      "see": "Oral Language Oral Language"
+    },
+    {
+      "term": "Instruction\u2014Oral Language Oral Language",
+      "type": "compound",
+      "concept": "Oral Language Oral Language",
+      "locations": [
+        "5/91"
+      ]
+    },
+    {
+      "term": "Instruction\u2014phoneme articulation",
+      "type": "compound",
+      "see": "phoneme articulation",
+      "concept": "phoneme articulation",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014Phonemic Awareness",
+      "type": "compound",
+      "see": "Phonemic Awareness",
+      "concept": "Phonemic Awareness",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014Phonemic Awareness Identifying",
+      "type": "compound",
+      "see": "Phonemic Awareness Identifying",
+      "concept": "Phonemic Awareness Identifying",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014phonics",
+      "type": "compound",
+      "see": "phonics",
+      "concept": "phonics",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014Phonics Family",
+      "type": "compound",
+      "see": "Phonics Family",
+      "concept": "Phonics Family",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014picture-text",
+      "type": "alias",
+      "see": "Picture-Text"
+    },
+    {
+      "term": "Instruction\u2014Picture-Text",
+      "type": "compound",
+      "concept": "Picture-Text",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Instruction\u2014reading comprehension",
+      "type": "alias",
+      "see": "reading comprehension"
+    },
+    {
+      "term": "Instruction\u2014reading comprehension",
+      "type": "compound",
+      "concept": "reading comprehension",
+      "locations": [
+        "8/50"
+      ]
+    },
+    {
+      "term": "Instruction\u2014reading skills book",
+      "type": "alias",
+      "see": "Reading Skills Book"
+    },
+    {
+      "term": "Instruction\u2014Reading Skills Book",
+      "type": "compound",
+      "concept": "Reading Skills Book",
+      "locations": [
+        "3/49",
+        "3/59",
+        "8/68"
+      ]
+    },
+    {
+      "term": "Instruction\u2014short-vowel",
+      "type": "alias",
+      "see": "Short-Vowel"
+    },
+    {
+      "term": "Instruction\u2014Short-Vowel",
+      "type": "compound",
+      "concept": "Short-Vowel",
+      "locations": [
+        "5/89"
+      ]
+    },
+    {
+      "term": "Instruction\u2014sound-out",
+      "type": "alias",
+      "see": "Sound-Out"
+    },
+    {
+      "term": "Instruction\u2014Sound-Out",
+      "type": "compound",
+      "concept": "Sound-Out",
+      "locations": [
+        "3/29",
+        "8/66"
+      ]
+    },
+    {
+      "term": "Instruction\u2014sound-spelling",
+      "type": "alias",
+      "see": "sound-spelling"
+    },
+    {
+      "term": "Instruction\u2014sound-spelling",
+      "type": "compound",
+      "concept": "sound-spelling",
+      "locations": [
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014spelling",
+      "type": "alias",
+      "see": "spelling"
+    },
+    {
+      "term": "Instruction\u2014spelling",
+      "type": "compound",
+      "concept": "spelling",
+      "locations": [
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014spelling card",
+      "type": "alias",
+      "see": "Spelling Card"
+    },
+    {
+      "term": "Instruction\u2014Spelling Card",
+      "type": "compound",
+      "concept": "Spelling Card",
+      "locations": [
+        "10/12"
+      ]
+    },
+    {
+      "term": "Instruction\u2014Teaching Writing",
+      "type": "compound",
+      "see": "Teaching Writing",
+      "concept": "Teaching Writing",
+      "locations": []
+    },
+    {
+      "term": "Instruction\u2014vocabulary",
+      "type": "alias",
+      "see": "Vocabulary"
+    },
+    {
+      "term": "Instruction\u2014Vocabulary",
+      "type": "compound",
+      "concept": "Vocabulary",
+      "locations": [
+        "5/91",
+        "8/50"
+      ]
+    },
+    {
+      "term": "Instruction\u2014Word Work Phonemic Awareness",
+      "type": "compound",
+      "see": "Word Work Phonemic Awareness",
+      "concept": "Word Work Phonemic Awareness",
+      "locations": []
+    },
+    {
+      "term": "letter formation",
+      "term_id": "letter_formation",
+      "type": "canonical",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Letter Formation Materials",
+      "term_id": "letter_formation_materials",
+      "type": "canonical",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "letter-sound",
+      "term_id": "lettersound",
+      "type": "canonical",
+      "locations": [
+        "3/50",
+        "10/12"
+      ]
+    },
+    {
+      "term": "letter-sound mapping",
+      "term_id": "lettersound_mapping",
+      "type": "canonical",
+      "locations": [
+        "3/50",
+        "15/45"
+      ]
+    },
+    {
+      "term": "letter-sound patterns",
+      "term_id": "lettersound_patterns",
+      "type": "canonical",
+      "locations": [
+        "10/12"
+      ]
+    },
+    {
+      "term": "letter-sounds",
+      "type": "alias",
+      "see": "letter-sound"
+    },
+    {
+      "term": "Long-Vowel",
+      "term_id": "longvowel",
+      "type": "canonical",
+      "locations": [
+        "5/89"
+      ]
+    },
+    {
+      "term": "Main Reader",
+      "term_id": "main_reader",
+      "type": "canonical",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "Main Reader Story Materials",
+      "term_id": "main_reader_story_materials",
+      "type": "canonical",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "memory word",
+      "term_id": "memory_word",
+      "type": "canonical",
+      "locations": [
+        "3/40",
+        "3/47",
+        "15/45"
+      ]
+    },
+    {
+      "term": "memory words",
+      "type": "alias",
+      "see": "memory word"
+    },
+    {
+      "term": "New Memory Words",
+      "term_id": "new_memory_words",
+      "type": "canonical",
+      "locations": [
+        "3/58"
+      ]
+    },
+    {
+      "term": "Oral Language",
+      "term_id": "oral_language",
+      "type": "canonical",
+      "locations": [
+        "5/91"
+      ]
+    },
+    {
+      "term": "Oral Language Oral Language",
+      "term_id": "oral_language_oral_language",
+      "type": "canonical",
+      "locations": [
+        "5/91"
+      ]
+    },
+    {
+      "term": "phoneme articulation",
+      "term_id": "phoneme_articulation",
+      "type": "canonical",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "Phonemic Awareness",
+      "term_id": "phonemic_awareness",
+      "type": "canonical",
+      "locations": [
+        "3/39",
+        "15/42"
+      ]
+    },
+    {
+      "term": "Phonemic Awareness Identifying",
+      "term_id": "phonemic_awareness_identifying",
+      "type": "canonical",
+      "locations": [
+        "3/39"
+      ]
+    },
+    {
+      "term": "phonics",
+      "term_id": "phonics",
+      "type": "canonical",
+      "locations": [
+        "3/32",
+        "15/42"
+      ]
+    },
+    {
+      "term": "Phonics Family",
+      "term_id": "phonics_family",
+      "type": "canonical",
+      "locations": [
+        "15/42"
+      ]
+    },
+    {
+      "term": "Picture-Text",
+      "term_id": "picturetext",
+      "type": "canonical",
+      "locations": [
+        "3/59"
+      ]
+    },
+    {
+      "term": "reading comprehension",
+      "term_id": "reading_comprehension",
+      "type": "canonical",
+      "locations": [
+        "8/50"
+      ]
+    },
+    {
+      "term": "Reading Skills Book",
+      "term_id": "reading_skills_book",
+      "type": "canonical",
+      "locations": [
+        "3/49",
+        "3/59",
+        "8/68"
+      ]
+    },
+    {
+      "term": "Reading Skills Books",
+      "type": "alias",
+      "see": "Reading Skills Book"
+    },
+    {
+      "term": "Short-Vowel",
+      "term_id": "shortvowel",
+      "type": "canonical",
+      "locations": [
+        "5/89"
+      ]
+    },
+    {
+      "term": "Sound-Out",
+      "term_id": "soundout",
+      "type": "canonical",
+      "locations": [
+        "3/29",
+        "8/66"
+      ]
+    },
+    {
+      "term": "sound-spelling",
+      "term_id": "soundspelling",
+      "type": "canonical",
+      "locations": [
+        "3/28",
+        "10/12",
+        "15/45"
+      ]
+    },
+    {
+      "term": "sound-spellings",
+      "type": "alias",
+      "see": "sound-spelling"
+    },
+    {
+      "term": "spelling",
+      "term_id": "spelling",
+      "type": "canonical",
+      "locations": [
+        "3/28",
+        "10/12",
+        "15/44",
+        "15/45"
+      ]
+    },
+    {
+      "term": "Spelling Card",
+      "term_id": "spelling_card",
+      "type": "canonical",
+      "locations": [
+        "3/28",
+        "10/12"
+      ]
+    },
+    {
+      "term": "Spelling Cards",
+      "type": "alias",
+      "see": "Spelling Card"
+    },
+    {
+      "term": "Teaching Writing",
+      "term_id": "teaching_writing",
+      "type": "canonical",
+      "locations": [
+        "8/72"
+      ]
+    },
+    {
+      "term": "Vocabulary",
+      "term_id": "vocabulary",
+      "type": "canonical",
+      "locations": [
+        "5/91",
+        "8/50"
+      ]
+    },
+    {
+      "term": "Vocabulary",
+      "term_id": "vocabulary_vocabulary",
+      "type": "canonical",
+      "locations": [
+        "5/91"
+      ]
+    },
+    {
+      "term": "Word Work Phonemic Awareness",
+      "term_id": "word_work_phonemic_awareness",
+      "type": "canonical",
+      "locations": [
+        "3/39"
+      ]
+    }
+  ]
+}

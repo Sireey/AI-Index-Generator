@@ -3,7 +3,7 @@
     "phase": 2,
     "source": "outputs/phase_1_pages.json",
     "config_hash": "f7a4b990",
-    "enrichment_timestamp": "2026-01-14T17:32:21.923411",
+    "enrichment_timestamp": "2026-01-14T21:07:24.753925",
     "statistics": {
       "total_pages": 110,
       "pages_with_unit": 102,
