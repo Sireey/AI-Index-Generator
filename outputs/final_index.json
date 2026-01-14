@@ -1,0 +1,570 @@
+{
+  "metadata": {
+    "phase": 6,
+    "sources": [
+      "outputs/phase_4_ontology.json",
+      "outputs/phase_5_evidence.json"
+    ],
+    "config_hash": "f7a4b990",
+    "generated_timestamp": "2026-01-14T17:32:24.171909",
+    "statistics": {
+      "total_concepts": 125,
+      "included_terms": 38,
+      "dropped_no_evidence": 87
+    }
+  },
+  "index": [
+    {
+      "term": "Close Reading",
+      "term_id": "close_reading",
+      "strand": "Reading",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "term": "Comprehension",
+      "term_id": "comprehension",
+      "strand": "Reading",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "term": "decoding",
+      "term_id": "decoding",
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        },
+        {
+          "unit": 3,
+          "page": 62
+        },
+        {
+          "unit": 5,
+          "page": 9
+        },
+        {
+          "unit": 10,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "term": "Decoding and Encoding",
+      "term_id": "decoding_and_encoding",
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "term": "Decoding and Fluency",
+      "term_id": "decoding_and_fluency",
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        }
+      ]
+    },
+    {
+      "term": "Decoding Support",
+      "term_id": "decoding_support",
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        },
+        {
+          "unit": 8,
+          "page": 81
+        }
+      ]
+    },
+    {
+      "term": "encoding",
+      "term_id": "encoding",
+      "strand": "Word Work",
+      "confidence": 0.9,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 34
+        },
+        {
+          "unit": 3,
+          "page": 40
+        },
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "term": "Fluency",
+      "term_id": "fluency",
+      "strand": "Reading",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 57
+        },
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "term": "independent reading",
+      "term_id": "independent_reading",
+      "strand": "Reading",
+      "confidence": 0.8,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 49
+        },
+        {
+          "unit": 3,
+          "page": 63
+        }
+      ]
+    },
+    {
+      "term": "letter formation",
+      "term_id": "letter_formation",
+      "strand": "Word Work",
+      "confidence": 0.8,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "term": "Letter Formation Materials",
+      "term_id": "letter_formation_materials",
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "term": "letter-sound",
+      "term_id": "lettersound",
+      "strand": "Word Work",
+      "confidence": 0.85,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        },
+        {
+          "unit": 10,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "term": "letter-sound mapping",
+      "term_id": "lettersound_mapping",
+      "strand": "Word Work",
+      "confidence": 0.75,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "term": "letter-sound patterns",
+      "term_id": "lettersound_patterns",
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 10,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "term": "Long-Vowel",
+      "term_id": "longvowel",
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 89
+        }
+      ]
+    },
+    {
+      "term": "Main Reader",
+      "term_id": "main_reader",
+      "strand": "Reading",
+      "confidence": 0.7,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "term": "Main Reader Story Materials",
+      "term_id": "main_reader_story_materials",
+      "strand": "Reading",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "term": "memory word",
+      "term_id": "memory_word",
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 40
+        },
+        {
+          "unit": 3,
+          "page": 47
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "term": "New Memory Words",
+      "term_id": "new_memory_words",
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        }
+      ]
+    },
+    {
+      "term": "Oral Language",
+      "term_id": "oral_language",
+      "strand": "Reading",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "term": "Oral Language Oral Language",
+      "term_id": "oral_language_oral_language",
+      "strand": "Reading",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "term": "phoneme articulation",
+      "term_id": "phoneme_articulation",
+      "strand": "Word Work",
+      "confidence": 0.7,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "term": "Phonemic Awareness",
+      "term_id": "phonemic_awareness",
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        },
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "term": "Phonemic Awareness Identifying",
+      "term_id": "phonemic_awareness_identifying",
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "term": "phonics",
+      "term_id": "phonics",
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 32
+        },
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "term": "Phonics Family",
+      "term_id": "phonics_family",
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "term": "Picture-Text",
+      "term_id": "picturetext",
+      "strand": "Reading",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "term": "reading comprehension",
+      "term_id": "reading_comprehension",
+      "strand": "Reading",
+      "confidence": 0.75,
+      "locations": [
+        {
+          "unit": 8,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "term": "Reading Skills Book",
+      "term_id": "reading_skills_book",
+      "strand": "Reading",
+      "confidence": 0.75,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 49
+        },
+        {
+          "unit": 3,
+          "page": 59
+        },
+        {
+          "unit": 8,
+          "page": 68
+        }
+      ]
+    },
+    {
+      "term": "Short-Vowel",
+      "term_id": "shortvowel",
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 89
+        }
+      ]
+    },
+    {
+      "term": "Sound-Out",
+      "term_id": "soundout",
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 29
+        },
+        {
+          "unit": 8,
+          "page": 66
+        }
+      ]
+    },
+    {
+      "term": "sound-spelling",
+      "term_id": "soundspelling",
+      "strand": "Word Work",
+      "confidence": 0.95,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 28
+        },
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "term": "spelling",
+      "term_id": "spelling",
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 28
+        },
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 15,
+          "page": 44
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "term": "Spelling Card",
+      "term_id": "spelling_card",
+      "strand": "Word Work",
+      "confidence": 0.7,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 28
+        },
+        {
+          "unit": 10,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "term": "Teaching Writing",
+      "term_id": "teaching_writing",
+      "strand": "Writing",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 8,
+          "page": 72
+        }
+      ]
+    },
+    {
+      "term": "Vocabulary",
+      "term_id": "vocabulary",
+      "strand": "Reading",
+      "confidence": 0.99,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        },
+        {
+          "unit": 8,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "term": "Vocabulary Vocabulary",
+      "term_id": "vocabulary_vocabulary",
+      "strand": "Reading",
+      "confidence": 0.65,
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "term": "Word Work Phonemic Awareness",
+      "term_id": "word_work_phonemic_awareness",
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    }
+  ]
+}

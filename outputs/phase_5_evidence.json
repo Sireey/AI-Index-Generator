@@ -1,0 +1,902 @@
+{
+  "metadata": {
+    "phase": 5,
+    "sources": [
+      "outputs/phase_2_enriched.json",
+      "outputs/phase_4_ontology.json"
+    ],
+    "config_hash": "f7a4b990",
+    "evidence_timestamp": "2026-01-14T17:32:24.171909",
+    "retrieval": {
+      "top_k": 5,
+      "allowed_section_types": [
+        "guided_practice",
+        "independent_practice",
+        "objective",
+        "primary_instruction"
+      ],
+      "embedding_model": "text-embedding-3-small",
+      "llm_model": "gpt-4o-mini"
+    },
+    "statistics": {
+      "total_concepts": 125,
+      "with_evidence": 38,
+      "without_evidence": 87
+    }
+  },
+  "evidence": [
+    {
+      "concept_id": "aloud_book_shared_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "aloud_shared_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "awareness_and_phonics_family",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "big_topic_connection_decoding",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "biography_key_vocabulary",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "blending",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "capitalization",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "character",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "choral_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "close_reading",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "comprehension",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "comprehension_comprehension_skills",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "comprehension_genre",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "comprehension_skills",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "connection_decoding_and_fluency",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "coral_reef_skills",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "credits",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "decodable_text",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "decoding",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 62
+        },
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 3,
+          "page": 50
+        },
+        {
+          "unit": 5,
+          "page": 9
+        }
+      ]
+    },
+    {
+      "concept_id": "decoding_and_encoding",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "concept_id": "decoding_and_fluency",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        }
+      ]
+    },
+    {
+      "concept_id": "decoding_support",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        },
+        {
+          "unit": 8,
+          "page": 81
+        }
+      ]
+    },
+    {
+      "concept_id": "differentiated_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "duper_magazine_vocabulary",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "echo_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "encoding",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 34
+        },
+        {
+          "unit": 15,
+          "page": 42
+        },
+        {
+          "unit": 3,
+          "page": 40
+        }
+      ]
+    },
+    {
+      "concept_id": "encoding_building",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "encoding_sh_words_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "encoding_wh_words_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "facts_and_opinions_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "flexible_options_weekly_reading_wrap",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "fluency",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        },
+        {
+          "unit": 3,
+          "page": 57
+        }
+      ]
+    },
+    {
+      "concept_id": "fluency_fluency",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "fluency_words",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "genre",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "grammar",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "grammar_connection",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "handwriting",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "identification_phonemic_awareness",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "independent_reading",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 49
+        },
+        {
+          "unit": 3,
+          "page": 63
+        }
+      ]
+    },
+    {
+      "concept_id": "independent_reading_children",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "independent_reading_log",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "independent_writing_have",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "know_listening_comprehension",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "lasting_lesson_close_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "lasting_lesson_shared_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "letter_formation",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "concept_id": "letter_formation_materials",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "concept_id": "lettersound",
+      "locations": [
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 3,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "concept_id": "lettersound_mapping",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 50
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "concept_id": "lettersound_patterns",
+      "locations": [
+        {
+          "unit": 10,
+          "page": 12
+        }
+      ]
+    },
+    {
+      "concept_id": "listening_comprehension",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "longvowel",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 89
+        }
+      ]
+    },
+    {
+      "concept_id": "main_reader",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "main_reader_story_guided_practice",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "main_reader_story_materials",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "main_reader_story_social",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "making_inferences",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "memory_word",
+      "locations": [
+        {
+          "unit": 15,
+          "page": 45
+        },
+        {
+          "unit": 3,
+          "page": 40
+        },
+        {
+          "unit": 3,
+          "page": 47
+        }
+      ]
+    },
+    {
+      "concept_id": "memory_word_card",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "most_fearless_scientist_genre",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "new_memory_words",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 58
+        }
+      ]
+    },
+    {
+      "concept_id": "new_spelling_words_with",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "opinions_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "oral_language",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "concept_id": "oral_language_oral_language",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "concept_id": "oral_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "partner_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "pattern_words_memory_words_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phoneme_articulation",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "concept_id": "phoneme_blending",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonemic_awareness",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        },
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "concept_id": "phonemic_awareness_and_phonics",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonemic_awareness_identifying",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "concept_id": "phonemic_phonemic_awareness_awareness",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonics",
+      "locations": [
+        {
+          "unit": 15,
+          "page": 42
+        },
+        {
+          "unit": 3,
+          "page": 32
+        }
+      ]
+    },
+    {
+      "concept_id": "phonics_and_decoding",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonics_family",
+      "locations": [
+        {
+          "unit": 15,
+          "page": 42
+        }
+      ]
+    },
+    {
+      "concept_id": "phonics_phonics",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonological_awareness",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "phonological_phonological_awareness_awareness",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "picturetext",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "pm_credits",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "punctuation",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "reader_response",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "reader_story_guided_practice",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "reading_comprehension",
+      "locations": [
+        {
+          "unit": 8,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "concept_id": "reading_reading_comprehension_comprehension",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "reading_skills_book",
+      "locations": [
+        {
+          "unit": 8,
+          "page": 68
+        },
+        {
+          "unit": 3,
+          "page": 49
+        },
+        {
+          "unit": 3,
+          "page": 59
+        }
+      ]
+    },
+    {
+      "concept_id": "reading_warm",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "sentence_structure",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "sentences_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "sentences_more_more_challenge_challenge",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "setting",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "shared_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "short_reader_story_vocabulary",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "shortvowel",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 89
+        }
+      ]
+    },
+    {
+      "concept_id": "soundout",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 29
+        },
+        {
+          "unit": 8,
+          "page": 66
+        }
+      ]
+    },
+    {
+      "concept_id": "soundspelling",
+      "locations": [
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 3,
+          "page": 28
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "concept_id": "spelling",
+      "locations": [
+        {
+          "unit": 15,
+          "page": 44
+        },
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 3,
+          "page": 28
+        },
+        {
+          "unit": 15,
+          "page": 45
+        }
+      ]
+    },
+    {
+      "concept_id": "spelling_card",
+      "locations": [
+        {
+          "unit": 10,
+          "page": 12
+        },
+        {
+          "unit": 3,
+          "page": 28
+        }
+      ]
+    },
+    {
+      "concept_id": "spelling_list",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "spelling_memory_words_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "spelling_spelling",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "spelling_test",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "story_word",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "super_secret_reader",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "syllable",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "teaching_writing",
+      "locations": [
+        {
+          "unit": 8,
+          "page": 72
+        }
+      ]
+    },
+    {
+      "concept_id": "text_complexity",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "text_features",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "use_letter_cards",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "vocabulary",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        },
+        {
+          "unit": 8,
+          "page": 50
+        }
+      ]
+    },
+    {
+      "concept_id": "vocabulary_homework_ch_pattern_words",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "vocabulary_identifying_synonyms_materials",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "vocabulary_see",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "vocabulary_use",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "vocabulary_vocabulary",
+      "locations": [
+        {
+          "unit": 5,
+          "page": 91
+        }
+      ]
+    },
+    {
+      "concept_id": "vocabulary_vocabulary_skill",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "whisper_reading",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "wild_relatives_genre",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "word_recognition_and_spelling",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "word_work_phonemic_awareness",
+      "locations": [
+        {
+          "unit": 3,
+          "page": 39
+        }
+      ]
+    },
+    {
+      "concept_id": "writing_rubric",
+      "locations": [],
+      "status": "no_evidence_found"
+    },
+    {
+      "concept_id": "writing_writing",
+      "locations": [],
+      "status": "no_evidence_found"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Teacher's Guide Index Generator - Configuration
+
+project:
+  name: "teachers-guide-index-generator"
+  version: "0.1.0"
+
+paths:
+  data_dir: "data"
+  outputs_dir: "outputs"
+  logs_dir: "logs"
+
+phase_1:
+  # PDF parsing settings
+  remove_headers: true
+  remove_footers: true
+  min_text_length: 10
+  
+  # Header/footer detection
+  header_max_y: 50        # pixels from top
+  footer_min_y_ratio: 0.92  # percentage from top
+
+determinism:
+  random_seed: 42
+  
+logging:
+  level: "INFO"
+  format: "jsonl"

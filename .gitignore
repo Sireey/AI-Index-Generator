@@ -1,0 +1,15 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv*/
+.venv/
+venv/
+
+# Local assistant artifacts
+.claude/
+
+# OS cruft
+.DS_Store
+Thumbs.db

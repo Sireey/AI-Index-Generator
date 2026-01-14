@@ -1,0 +1,43 @@
+{
+  "project": "teachers-guide-index-generator",
+  "current_phase": 6,
+  "phases": {
+    "1": {
+      "name": "Document Ingestion & Text Extraction",
+      "status": "completed",
+      "approved": true,
+      "approved_at": "2026-01-14"
+    },
+    "2": {
+      "name": "Structure & Metadata Enrichment",
+      "status": "completed",
+      "approved": true,
+      "approved_at": "2026-01-14"
+    },
+    "3": {
+      "name": "Candidate Concept Extraction",
+      "status": "completed",
+      "approved": true,
+      "approved_at": "2026-01-14"
+    },
+    "4": {
+      "name": "Bootstrapped Ontology Freeze",
+      "status": "completed",
+      "approved": true,
+      "approved_at": "2026-01-14"
+    },
+    "5": {
+      "name": "Evidence Mapping",
+      "status": "completed",
+      "approved": true,
+      "approved_at": "2026-01-14"
+    },
+    "6": {
+      "name": "Index Assembly + Demo App",
+      "status": "completed",
+      "approved": false,
+      "completed_at": "2026-01-14"
+    }
+  },
+  "last_updated": "2026-01-14"
+}

@@ -1,0 +1,2289 @@
+{
+  "metadata": {
+    "phase": 4,
+    "source": "outputs/phase_3_candidates.json",
+    "config_hash": "f7a4b990",
+    "freeze_timestamp": "2026-01-14T17:32:23.651520",
+    "statistics": {
+      "total_candidates": 1184,
+      "promoted_terms": 125,
+      "rejection_rate": 0.89,
+      "by_strand": {
+        "Word Work": 49,
+        "Reading": 60,
+        "Writing": 16
+      },
+      "by_promotion_reason": {
+        "overview_section": 117,
+        "multi_unit_instructional": 8
+      },
+      "confidence_distribution": {
+        "high (>=0.8)": 16,
+        "medium (0.6-0.8)": 67,
+        "low (<0.6)": 42
+      }
+    },
+    "promotion_rules": {
+      "rule_1": "Appears in reference/overview sections with evidence >= 2",
+      "rule_2": "Appears in >= 2 units AND in instructional sections",
+      "strand_requirement": "Strand must be deterministically inferred (no None allowed)"
+    }
+  },
+  "ontology": [
+    {
+      "id": "decoding",
+      "display": "decoding",
+      "normalized": "decoding",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 107,
+      "units": [
+        3,
+        5,
+        8,
+        10,
+        15
+      ],
+      "section_types": [
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "fluency",
+      "display": "Fluency",
+      "normalized": "fluency",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 52,
+      "units": [
+        3,
+        5,
+        8,
+        15,
+        17
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "memory_word",
+      "display": "memory word",
+      "normalized": "memory word",
+      "aliases": [
+        "memory words"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 169,
+      "units": [
+        1,
+        3,
+        8,
+        10,
+        15,
+        17
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonemic_awareness",
+      "display": "Phonemic Awareness",
+      "normalized": "phonemic awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 84,
+      "units": [
+        1,
+        3,
+        5,
+        8,
+        15
+      ],
+      "section_types": [
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonics",
+      "display": "phonics",
+      "normalized": "phonics",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 72,
+      "units": [
+        1,
+        3,
+        5,
+        8,
+        15,
+        17
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "spelling",
+      "display": "spelling",
+      "normalized": "spelling",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 100,
+      "units": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        15
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "independent_practice",
+        "objective",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "display": "Vocabulary",
+      "normalized": "vocabulary",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.99,
+      "promotion_reason": "overview_section",
+      "evidence_count": 96,
+      "units": [
+        3,
+        5,
+        8,
+        15,
+        17
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "grammar",
+      "display": "Grammar",
+      "normalized": "grammar",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.95,
+      "promotion_reason": "overview_section",
+      "evidence_count": 37,
+      "units": [
+        1,
+        3,
+        5,
+        8,
+        17
+      ],
+      "section_types": [
+        "assessment",
+        "independent_practice",
+        "objective",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "soundspelling",
+      "display": "sound-spelling",
+      "normalized": "sound-spelling",
+      "aliases": [
+        "sound-spellings"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.95,
+      "promotion_reason": "overview_section",
+      "evidence_count": 59,
+      "units": [
+        3,
+        10,
+        15
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "encoding",
+      "display": "encoding",
+      "normalized": "encoding",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.9,
+      "promotion_reason": "overview_section",
+      "evidence_count": 49,
+      "units": [
+        3,
+        10,
+        15
+      ],
+      "section_types": [
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "shared_reading",
+      "display": "shared reading",
+      "normalized": "shared reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.9,
+      "promotion_reason": "overview_section",
+      "evidence_count": 18,
+      "units": [
+        3,
+        5,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "handwriting",
+      "display": "handwriting",
+      "normalized": "handwriting",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.85,
+      "promotion_reason": "overview_section",
+      "evidence_count": 24,
+      "units": [
+        3,
+        15
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "lettersound",
+      "display": "letter-sound",
+      "normalized": "letter-sound",
+      "aliases": [
+        "letter-sounds"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.85,
+      "promotion_reason": "overview_section",
+      "evidence_count": 15,
+      "units": [
+        1,
+        3,
+        8,
+        10,
+        15
+      ],
+      "section_types": [
+        "assessment",
+        "independent_practice",
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "character",
+      "display": "character",
+      "normalized": "character",
+      "aliases": [
+        "characters"
+      ],
+      "strand": "Reading",
+      "confidence": 0.8,
+      "promotion_reason": "overview_section",
+      "evidence_count": 16,
+      "units": [
+        1,
+        3,
+        8,
+        15
+      ],
+      "section_types": [
+        "guided_practice",
+        "independent_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "independent_reading",
+      "display": "independent reading",
+      "normalized": "independent reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.8,
+      "promotion_reason": "overview_section",
+      "evidence_count": 17,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "letter_formation",
+      "display": "letter formation",
+      "normalized": "letter formation",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.8,
+      "promotion_reason": "overview_section",
+      "evidence_count": 16,
+      "units": [
+        3,
+        15
+      ],
+      "section_types": [
+        "assessment",
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "fluency_fluency",
+      "display": "Fluency Fluency",
+      "normalized": "fluency fluency",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 5,
+      "units": [
+        3,
+        5,
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "genre",
+      "display": "Genre",
+      "normalized": "genre",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 11,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "lettersound_mapping",
+      "display": "letter-sound mapping",
+      "normalized": "letter-sound mapping",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 8,
+      "units": [
+        1,
+        3,
+        15
+      ],
+      "section_types": [
+        "independent_practice",
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "oral_reading",
+      "display": "oral reading",
+      "normalized": "oral reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 10,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonological_awareness",
+      "display": "phonological awareness",
+      "normalized": "phonological awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 7,
+      "units": [
+        3,
+        5,
+        15,
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "punctuation",
+      "display": "punctuation",
+      "normalized": "punctuation",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 6,
+      "units": [
+        3,
+        5,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "reading_comprehension",
+      "display": "reading comprehension",
+      "normalized": "reading comprehension",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 9,
+      "units": [
+        3,
+        5,
+        8
+      ],
+      "section_types": [
+        "assessment",
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "reading_skills_book",
+      "display": "Reading Skills Book",
+      "normalized": "reading skills book",
+      "aliases": [
+        "Reading Skills Books"
+      ],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 18,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "short_reader_story_vocabulary",
+      "display": "Short Reader Story Vocabulary",
+      "normalized": "short reader story vocabulary",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 6,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "writing_writing",
+      "display": "Writing Writing",
+      "normalized": "writing writing",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.75,
+      "promotion_reason": "overview_section",
+      "evidence_count": 6,
+      "units": [
+        3,
+        5,
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "choral_reading",
+      "display": "choral reading",
+      "normalized": "choral reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "credits",
+      "display": "Credits",
+      "normalized": "credits",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 8,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "main_reader",
+      "display": "Main Reader",
+      "normalized": "main reader",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 12,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "phoneme_articulation",
+      "display": "phoneme articulation",
+      "normalized": "phoneme articulation",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 8,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "sentence_structure",
+      "display": "Sentence Structure",
+      "normalized": "sentence structure",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 6,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "setting",
+      "display": "setting",
+      "normalized": "setting",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 8,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "spelling_card",
+      "display": "Spelling Card",
+      "normalized": "spelling card",
+      "aliases": [
+        "Spelling Cards"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.7,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 10,
+      "units": [
+        3,
+        10
+      ],
+      "section_types": [
+        "independent_practice",
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "story_word",
+      "display": "Story Word",
+      "normalized": "story word",
+      "aliases": [
+        "Story Words"
+      ],
+      "strand": "Reading",
+      "confidence": 0.7,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 10,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "super_secret_reader",
+      "display": "Super Secret Reader",
+      "normalized": "super secret reader",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.7,
+      "promotion_reason": "overview_section",
+      "evidence_count": 5,
+      "units": [
+        3,
+        15
+      ],
+      "section_types": [
+        "independent_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "decoding_and_encoding",
+      "display": "Decoding and Encoding",
+      "normalized": "decoding and encoding",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 9,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "echo_reading",
+      "display": "Echo Reading",
+      "normalized": "echo reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "longvowel",
+      "display": "Long-Vowel",
+      "normalized": "long-vowel",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 5,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "main_reader_story_materials",
+      "display": "Main Reader Story Materials",
+      "normalized": "main reader story materials",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 5,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "partner_reading",
+      "display": "Partner Reading",
+      "normalized": "partner reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "picturetext",
+      "display": "Picture-Text",
+      "normalized": "picture-text",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 6,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "reading_warm",
+      "display": "Reading Warm",
+      "normalized": "reading warm",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 5,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "soundout",
+      "display": "Sound-Out",
+      "normalized": "sound-out",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.65,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 6,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "vocabulary_vocabulary",
+      "display": "Vocabulary Vocabulary",
+      "normalized": "vocabulary vocabulary",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "whisper_reading",
+      "display": "Whisper Reading",
+      "normalized": "whisper reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "writing_rubric",
+      "display": "Writing Rubric",
+      "normalized": "writing rubric",
+      "aliases": [
+        "Writing Rubrics"
+      ],
+      "strand": "Writing",
+      "confidence": 0.65,
+      "promotion_reason": "overview_section",
+      "evidence_count": 5,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "assessment",
+        "reference"
+      ]
+    },
+    {
+      "id": "aloud_book_shared_reading",
+      "display": "Aloud Book Shared Reading",
+      "normalized": "aloud book shared reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "aloud_shared_reading",
+      "display": "Aloud Shared Reading",
+      "normalized": "aloud shared reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "awareness_and_phonics_family",
+      "display": "Awareness and Phonics Family",
+      "normalized": "awareness and phonics family",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        15
+      ],
+      "section_types": [
+        "independent_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "big_topic_connection_decoding",
+      "display": "Big Topic Connection Decoding",
+      "normalized": "big topic connection decoding",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "biography_key_vocabulary",
+      "display": "Biography Key Vocabulary",
+      "normalized": "biography key vocabulary",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "capitalization",
+      "display": "capitalization",
+      "normalized": "capitalization",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "close_reading",
+      "display": "Close Reading",
+      "normalized": "close reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "connection_decoding_and_fluency",
+      "display": "Connection Decoding and Fluency",
+      "normalized": "connection decoding and fluency",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "decodable_text",
+      "display": "decodable text",
+      "normalized": "decodable text",
+      "aliases": [
+        "Decodable Texts"
+      ],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "decoding_support",
+      "display": "Decoding Support",
+      "normalized": "decoding support",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "differentiated_reading",
+      "display": "Differentiated Reading",
+      "normalized": "differentiated reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "duper_magazine_vocabulary",
+      "display": "Duper Magazine Vocabulary",
+      "normalized": "duper magazine vocabulary",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "independent_reading_children",
+      "display": "Independent Reading Children",
+      "normalized": "independent reading children",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "independent_reading_log",
+      "display": "Independent Reading Log",
+      "normalized": "independent reading log",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "independent_writing_have",
+      "display": "Independent Writing Have",
+      "normalized": "independent writing have",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "objective",
+        "reference"
+      ]
+    },
+    {
+      "id": "lasting_lesson_close_reading",
+      "display": "Lasting Lesson Close Reading",
+      "normalized": "lasting lesson close reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "lasting_lesson_shared_reading",
+      "display": "Lasting Lesson Shared Reading",
+      "normalized": "lasting lesson shared reading",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "letter_formation_materials",
+      "display": "Letter Formation Materials",
+      "normalized": "letter formation materials",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "listening_comprehension",
+      "display": "Listening Comprehension",
+      "normalized": "listening comprehension",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "making_inferences",
+      "display": "making inferences",
+      "normalized": "making inferences",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "most_fearless_scientist_genre",
+      "display": "Most Fearless Scientist Genre",
+      "normalized": "most fearless scientist genre",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "new_memory_words",
+      "display": "New Memory Words",
+      "normalized": "new memory words",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        1,
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "oral_language",
+      "display": "Oral Language",
+      "normalized": "oral language",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "oral_language_oral_language",
+      "display": "Oral Language Oral Language",
+      "normalized": "oral language oral language",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonemic_phonemic_awareness_awareness",
+      "display": "Phonemic Phonemic Awareness Awareness",
+      "normalized": "phonemic phonemic awareness awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonics_family",
+      "display": "Phonics Family",
+      "normalized": "phonics family",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        15
+      ],
+      "section_types": [
+        "independent_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "phonics_phonics",
+      "display": "Phonics Phonics",
+      "normalized": "phonics phonics",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "phonological_phonological_awareness_awareness",
+      "display": "Phonological Phonological Awareness Awareness",
+      "normalized": "phonological phonological awareness awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "reader_response",
+      "display": "Reader Response",
+      "normalized": "reader response",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "reading_reading_comprehension_comprehension",
+      "display": "Reading Reading Comprehension Comprehension",
+      "normalized": "reading reading comprehension comprehension",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "sentences_materials",
+      "display": "Sentences Materials",
+      "normalized": "sentences materials",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "shortvowel",
+      "display": "Short-Vowel",
+      "normalized": "short-vowel",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "spelling_memory_words_materials",
+      "display": "Spelling Memory Words Materials",
+      "normalized": "spelling memory words materials",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "spelling_spelling",
+      "display": "Spelling Spelling",
+      "normalized": "spelling spelling",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3,
+        5
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "text_features",
+      "display": "Text Features",
+      "normalized": "text features",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 4,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "vocabulary_vocabulary_skill",
+      "display": "Vocabulary Vocabulary Skill",
+      "normalized": "vocabulary vocabulary skill",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 4,
+      "units": [
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "wild_relatives_genre",
+      "display": "Wild Relatives Genre",
+      "normalized": "wild relatives genre",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.6,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "blending",
+      "display": "blending",
+      "normalized": "blending",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "comprehension",
+      "display": "Comprehension",
+      "normalized": "comprehension",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "comprehension_comprehension_skills",
+      "display": "Comprehension Comprehension Skills",
+      "normalized": "comprehension comprehension skills",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "comprehension_genre",
+      "display": "Comprehension Genre",
+      "normalized": "comprehension genre",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "comprehension_skills",
+      "display": "Comprehension Skills",
+      "normalized": "comprehension skills",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        17
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "coral_reef_skills",
+      "display": "Coral Reef Skills",
+      "normalized": "coral reef skills",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "decoding_and_fluency",
+      "display": "Decoding and Fluency",
+      "normalized": "decoding and fluency",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "encoding_building",
+      "display": "Encoding Building",
+      "normalized": "encoding building",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "encoding_sh_words_materials",
+      "display": "Encoding sh Words Materials",
+      "normalized": "encoding sh words materials",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "encoding_wh_words_materials",
+      "display": "Encoding wh Words Materials",
+      "normalized": "encoding wh words materials",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "facts_and_opinions_materials",
+      "display": "Facts and Opinions Materials",
+      "normalized": "facts and opinions materials",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "flexible_options_weekly_reading_wrap",
+      "display": "Flexible Options Weekly Reading Wrap",
+      "normalized": "flexible options weekly reading wrap",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "fluency_words",
+      "display": "Fluency Words",
+      "normalized": "fluency words",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "grammar_connection",
+      "display": "Grammar Connection",
+      "normalized": "grammar connection",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "objective",
+        "reference"
+      ]
+    },
+    {
+      "id": "identification_phonemic_awareness",
+      "display": "Identification Phonemic Awareness",
+      "normalized": "identification phonemic awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "know_listening_comprehension",
+      "display": "Know Listening Comprehension",
+      "normalized": "know listening comprehension",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "lettersound_patterns",
+      "display": "letter-sound patterns",
+      "normalized": "letter-sound patterns",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        10
+      ],
+      "section_types": [
+        "primary_instruction",
+        "reference"
+      ]
+    },
+    {
+      "id": "main_reader_story_guided_practice",
+      "display": "Main Reader Story Guided Practice",
+      "normalized": "main reader story guided practice",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "main_reader_story_social",
+      "display": "Main Reader Story Social",
+      "normalized": "main reader story social",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "memory_word_card",
+      "display": "Memory Word Card",
+      "normalized": "memory word card",
+      "aliases": [
+        "Memory Word Cards"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "new_spelling_words_with",
+      "display": "New Spelling Words With",
+      "normalized": "new spelling words with",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "opinions_materials",
+      "display": "Opinions Materials",
+      "normalized": "opinions materials",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "pattern_words_memory_words_reading",
+      "display": "Pattern Words Memory Words Reading",
+      "normalized": "pattern words memory words reading",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "phoneme_blending",
+      "display": "phoneme blending",
+      "normalized": "phoneme blending",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "phonemic_awareness_and_phonics",
+      "display": "Phonemic Awareness and Phonics",
+      "normalized": "phonemic awareness and phonics",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "phonemic_awareness_identifying",
+      "display": "Phonemic Awareness Identifying",
+      "normalized": "phonemic awareness identifying",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "phonics_and_decoding",
+      "display": "Phonics and Decoding",
+      "normalized": "phonics and decoding",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "pm_credits",
+      "display": "Pm Credits",
+      "normalized": "pm credits",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "multi_unit_instructional",
+      "evidence_count": 2,
+      "units": [
+        3,
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "primary_instruction"
+      ]
+    },
+    {
+      "id": "reader_story_guided_practice",
+      "display": "Reader Story Guided Practice",
+      "normalized": "reader story guided practice",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "sentences_more_more_challenge_challenge",
+      "display": "Sentences More More Challenge Challenge",
+      "normalized": "sentences more more challenge challenge",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "spelling_list",
+      "display": "Spelling List",
+      "normalized": "spelling list",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        1
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "spelling_test",
+      "display": "Spelling Test",
+      "normalized": "spelling test",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        1
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "syllable",
+      "display": "syllable",
+      "normalized": "syllable",
+      "aliases": [
+        "syllables"
+      ],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "teaching_writing",
+      "display": "Teaching Writing",
+      "normalized": "teaching writing",
+      "aliases": [],
+      "strand": "Writing",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        8
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "text_complexity",
+      "display": "Text Complexity",
+      "normalized": "text complexity",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference",
+        "unknown"
+      ]
+    },
+    {
+      "id": "use_letter_cards",
+      "display": "Use Letter Cards",
+      "normalized": "use letter cards",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "vocabulary_homework_ch_pattern_words",
+      "display": "Vocabulary Homework Ch Pattern Words",
+      "normalized": "vocabulary homework ch pattern words",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    },
+    {
+      "id": "vocabulary_identifying_synonyms_materials",
+      "display": "Vocabulary Identifying Synonyms Materials",
+      "normalized": "vocabulary identifying synonyms materials",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "vocabulary_see",
+      "display": "Vocabulary See",
+      "normalized": "vocabulary see",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "vocabulary_use",
+      "display": "Vocabulary Use",
+      "normalized": "vocabulary use",
+      "aliases": [],
+      "strand": "Reading",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "word_recognition_and_spelling",
+      "display": "Word Recognition and Spelling",
+      "normalized": "word recognition and spelling",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 3,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "reference"
+      ]
+    },
+    {
+      "id": "word_work_phonemic_awareness",
+      "display": "Word Work Phonemic Awareness",
+      "normalized": "word work phonemic awareness",
+      "aliases": [],
+      "strand": "Word Work",
+      "confidence": 0.55,
+      "promotion_reason": "overview_section",
+      "evidence_count": 2,
+      "units": [
+        3
+      ],
+      "section_types": [
+        "guided_practice",
+        "reference"
+      ]
+    }
+  ]
+}
